@@ -3,7 +3,8 @@
   <div class="seg" id="kindSeg">
     <button data-k="ride" class="on">🏍️ Ride</button>
     <button data-k="fuel">⛽ Petrol</button>
-    <button data-k="odo">🔢 Odometer</button>
+    <button data-k="earning">₹ Earning</button>
+    <button data-k="odo">🔢 Odo</button>
   </div>
 
   <form class="card" id="rideForm" autocomplete="off">
@@ -37,6 +38,17 @@
     <label for="fNote">Note (optional)</label><input id="fNote" type="text" maxlength="120" placeholder="pump / station">
     <button class="btn full" id="fSave" type="submit">Save petrol</button>
     <button class="btn ghost full" id="fCancel" type="button" style="display:none">Cancel edit</button>
+  </form>
+
+  <form class="card" id="earnForm" autocomplete="off" style="display:none">
+    <h2 id="earnTitle">Add earning</h2>
+    <label for="eDate">Date</label><input type="date" id="eDate" required>
+    <label for="eAmt">Amount earned (₹)</label><input id="eAmt" type="number" inputmode="decimal" step="0.01" min="0" placeholder="e.g. 850" required>
+    <p class="note">Log your day's delivery earnings (you can add multiple shifts or one total).</p>
+    <div class="price" style="display:block;margin-top:10px" id="ePreview"></div>
+    <label for="eNote">Note (optional)</label><input id="eNote" type="text" maxlength="120" placeholder="e.g. Zepto, Swiggy, tips, incentive">
+    <button class="btn full" id="eSave" type="submit">Save earning</button>
+    <button class="btn ghost full" id="eCancel" type="button" style="display:none">Cancel edit</button>
   </form>
 
   <form class="card" id="odoForm" autocomplete="off" style="display:none">

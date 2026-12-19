@@ -1,4 +1,4 @@
-const C = 'ridelog-express-v1';
+const C = 'ridelog-express-v3';
 const ASSETS = ['/css/style.css', '/js/app.js', '/icon-192.png', '/manifest.webmanifest'];
 
 self.addEventListener('install', e => {

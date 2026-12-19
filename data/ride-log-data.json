@@ -11,7 +11,7 @@
   },
   "meta": {
     "lastBackup": "2026-12-19T09:10:17.274Z",
-    "lastSaved": "2026-12-19T09:10:17.274Z"
+    "lastSaved": "2026-12-19T17:32:53.838Z"
   },
   "entries": [
     {
@@ -34,6 +34,43 @@
       "odo": null,
       "full": false,
       "note": "BPCL Seaport Airport Road"
+    },
+    {
+      "id": "bdea399e-d71c-488b-a97d-0946e37eb0a8",
+      "ts": 1797701420420,
+      "kind": "earning",
+      "date": "2026-12-18",
+      "amount": 1077,
+      "note": "Zepto"
+    },
+    {
+      "id": "8da44065-3cbe-4600-ac4e-799e2f758236",
+      "ts": 1797701465646,
+      "kind": "earning",
+      "date": "2026-12-19",
+      "amount": 1039,
+      "note": "zepto"
+    },
+    {
+      "id": "7cb947e6-6253-4b16-b1e0-9fab8e781c59",
+      "ts": 1797701489709,
+      "kind": "fuel",
+      "date": "2026-12-19",
+      "amount": 260,
+      "price": 113.53,
+      "litres": 2.29,
+      "odo": null,
+      "full": false,
+      "note": ""
+    },
+    {
+      "id": "79fd4965-7fe7-496d-84af-0f4961b60bb3",
+      "ts": 1797701499771,
+      "kind": "ride",
+      "date": "2026-12-19",
+      "type": "delivery",
+      "km": 98,
+      "note": ""
     }
   ]
 }

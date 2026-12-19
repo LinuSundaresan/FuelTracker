@@ -2,6 +2,7 @@
 <section id="home" class="on">
   <div class="chips" id="homeChips"></div>
   <div class="card"><div class="grid" id="homeStats"></div></div>
+  <div class="card verdict" id="verdictCard"></div>
   <div class="card" id="odoCard"></div>
   <div class="card">
     <h2>Km per day · last 30 days</h2>
@@ -14,7 +15,13 @@
     <div class="chartbox" id="chMonthKm"></div>
   </div>
   <div class="card">
-    <h2>Petrol spend per month (₹)</h2>
+    <h2>Earnings vs est. petrol · last 30 days</h2>
+    <div class="legend"><span><i style="background:var(--earn)"></i>Earnings</span><span><i style="background:var(--bad)"></i>Est. petrol (avg ₹/km)</span></div>
+    <div class="chartbox" id="chDailyEarn"></div>
+  </div>
+  <div class="card">
+    <h2>Earnings vs petrol spend per month (₹)</h2>
+    <div class="legend"><span><i style="background:var(--earn)"></i>Earnings</span><span><i style="background:var(--fuel)"></i>Petrol spent</span></div>
     <div class="chartbox" id="chMonthSpend"></div>
   </div>
   <div class="card">
