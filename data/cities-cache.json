@@ -1,0 +1,2986 @@
+[
+  {
+    "city": "Adilabad",
+    "price": 117.08
+  },
+  {
+    "city": "Agar",
+    "price": 115.61
+  },
+  {
+    "city": "Agartala",
+    "price": 104.96
+  },
+  {
+    "city": "Agra",
+    "price": 101.66
+  },
+  {
+    "city": "Ahmedabad",
+    "price": 102.15
+  },
+  {
+    "city": "Ahmednagar",
+    "price": 112.41
+  },
+  {
+    "city": "Aizwal",
+    "price": 106.54
+  },
+  {
+    "city": "Ajmer",
+    "price": 112.31
+  },
+  {
+    "city": "Akola",
+    "price": 111.78
+  },
+  {
+    "city": "Alappuzha",
+    "price": 114.19
+  },
+  {
+    "city": "Aligarh",
+    "price": 101.92
+  },
+  {
+    "city": "Alipurduar",
+    "price": 113.59
+  },
+  {
+    "city": "Alirajpur",
+    "price": 115.58
+  },
+  {
+    "city": "Allahabad",
+    "price": 101.96
+  },
+  {
+    "city": "Almora",
+    "price": 100.81
+  },
+  {
+    "city": "Alwar",
+    "price": 113.07
+  },
+  {
+    "city": "Ambala",
+    "price": 103.32
+  },
+  {
+    "city": "Ambedkarnagar",
+    "price": 102.76
+  },
+  {
+    "city": "Amethi Csm Nagar",
+    "price": 103.21
+  },
+  {
+    "city": "Amravati",
+    "price": 111.97
+  },
+  {
+    "city": "Amreli",
+    "price": 102.89
+  },
+  {
+    "city": "Amritsar",
+    "price": 105.56
+  },
+  {
+    "city": "Amroha",
+    "price": 102.26
+  },
+  {
+    "city": "Anand",
+    "price": 101.77
+  },
+  {
+    "city": "Anantapur",
+    "price": 118.1
+  },
+  {
+    "city": "Anantnag",
+    "price": 108.35
+  },
+  {
+    "city": "Angul",
+    "price": 110.26
+  },
+  {
+    "city": "Anupur",
+    "price": 116.01
+  },
+  {
+    "city": "Araria",
+    "price": 115.06
+  },
+  {
+    "city": "Aravalli",
+    "price": 102.96
+  },
+  {
+    "city": "Ariyalur",
+    "price": 109.75
+  },
+  {
+    "city": "Arwal",
+    "price": 113.93
+  },
+  {
+    "city": "Ashoknagar",
+    "price": 114.91
+  },
+  {
+    "city": "Auraiya",
+    "price": 102.26
+  },
+  {
+    "city": "Aurangabad",
+    "price": 112.08
+  },
+  {
+    "city": "Azamgarh",
+    "price": 102.93
+  },
+  {
+    "city": "Badgam",
+    "price": 108.43
+  },
+  {
+    "city": "Badwani",
+    "price": 116.03
+  },
+  {
+    "city": "Bagalkot",
+    "price": 111.01
+  },
+  {
+    "city": "Bageshwar",
+    "price": 101.17
+  },
+  {
+    "city": "Bagpat",
+    "price": 101.78
+  },
+  {
+    "city": "Bahraich",
+    "price": 102.16
+  },
+  {
+    "city": "Baksa",
+    "price": 106.16
+  },
+  {
+    "city": "Balaghat",
+    "price": 116.02
+  },
+  {
+    "city": "Baleshwar",
+    "price": 109.52
+  },
+  {
+    "city": "Ballia",
+    "price": 102.61
+  },
+  {
+    "city": "Balod",
+    "price": 108.4
+  },
+  {
+    "city": "Balodabazar",
+    "price": 108.61
+  },
+  {
+    "city": "Balrampur",
+    "price": 102.17
+  },
+  {
+    "city": "Banas Kantha",
+    "price": 101.8
+  },
+  {
+    "city": "Banda",
+    "price": 102.91
+  },
+  {
+    "city": "Bandipora",
+    "price": 108.41
+  },
+  {
+    "city": "Bangalore",
+    "price": 111.68
+  },
+  {
+    "city": "Bangalore Rural",
+    "price": 112.06
+  },
+  {
+    "city": "Banka",
+    "price": 114.86
+  },
+  {
+    "city": "Bankura",
+    "price": 113.47
+  },
+  {
+    "city": "Banswara",
+    "price": 114.15
+  },
+  {
+    "city": "Barabanki",
+    "price": 102.68
+  },
+  {
+    "city": "Baramullah",
+    "price": 108.73
+  },
+  {
+    "city": "Baran",
+    "price": 112.68
+  },
+  {
+    "city": "Bareilly",
+    "price": 101.78
+  },
+  {
+    "city": "Bargarh",
+    "price": 109.84
+  },
+  {
+    "city": "Barmer",
+    "price": 114
+  },
+  {
+    "city": "Barnala",
+    "price": 105.02
+  },
+  {
+    "city": "Barpeta",
+    "price": 106.16
+  },
+  {
+    "city": "Bastar",
+    "price": 108.4
+  },
+  {
+    "city": "Basti",
+    "price": 102.66
+  },
+  {
+    "city": "Bathinda",
+    "price": 104.63
+  },
+  {
+    "city": "Beed",
+    "price": 112.45
+  },
+  {
+    "city": "Begusarai",
+    "price": 114.54
+  },
+  {
+    "city": "Belgaum",
+    "price": 110.71
+  },
+  {
+    "city": "Bellary",
+    "price": 112.02
+  },
+  {
+    "city": "Bemetara",
+    "price": 108.61
+  },
+  {
+    "city": "Betul",
+    "price": 114.42
+  },
+  {
+    "city": "Bhadradri Kothagudem",
+    "price": 115.87
+  },
+  {
+    "city": "Bhadrak",
+    "price": 109.52
+  },
+  {
+    "city": "Bhagalpur",
+    "price": 113.94
+  },
+  {
+    "city": "Bhandara",
+    "price": 112.81
+  },
+  {
+    "city": "Bharatpur",
+    "price": 112.28
+  },
+  {
+    "city": "Bharuch",
+    "price": 102.61
+  },
+  {
+    "city": "Bhavnagar",
+    "price": 103.41
+  },
+  {
+    "city": "Bhilwara",
+    "price": 113.66
+  },
+  {
+    "city": "Bhind",
+    "price": 114.82
+  },
+  {
+    "city": "Bhiwani",
+    "price": 103.71
+  },
+  {
+    "city": "Bhojpur",
+    "price": 114.37
+  },
+  {
+    "city": "Bhopal",
+    "price": 114.36
+  },
+  {
+    "city": "Bhubhaneswar",
+    "price": 108.97
+  },
+  {
+    "city": "Bidar",
+    "price": 111.2
+  },
+  {
+    "city": "Bijapur",
+    "price": 108.4
+  },
+  {
+    "city": "Bijnor",
+    "price": 101.76
+  },
+  {
+    "city": "Bikaner",
+    "price": 114.15
+  },
+  {
+    "city": "Bilaspur",
+    "price": 102.08
+  },
+  {
+    "city": "Birbhum",
+    "price": 113.91
+  },
+  {
+    "city": "Bishnupur",
+    "price": 107.27
+  },
+  {
+    "city": "Biswanath",
+    "price": 106.16
+  },
+  {
+    "city": "Bokaro",
+    "price": 105.72
+  },
+  {
+    "city": "Bolangir",
+    "price": 110.49
+  },
+  {
+    "city": "Bongaigaon",
+    "price": 106.33
+  },
+  {
+    "city": "Botad",
+    "price": 103.08
+  },
+  {
+    "city": "Boudh",
+    "price": 110.44
+  },
+  {
+    "city": "Budaun",
+    "price": 102.11
+  },
+  {
+    "city": "Bulandshahr",
+    "price": 102.59
+  },
+  {
+    "city": "Buldhana",
+    "price": 112.63
+  },
+  {
+    "city": "Bundi",
+    "price": 112.44
+  },
+  {
+    "city": "Burhanpur",
+    "price": 116.03
+  },
+  {
+    "city": "Buxar",
+    "price": 114.83
+  },
+  {
+    "city": "Cachar",
+    "price": 106.56
+  },
+  {
+    "city": "Central Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "Chamba",
+    "price": 102.2
+  },
+  {
+    "city": "Chamoli",
+    "price": 101.77
+  },
+  {
+    "city": "Champawat",
+    "price": 100.45
+  },
+  {
+    "city": "Champhai",
+    "price": 106.99
+  },
+  {
+    "city": "Chamrajnagar",
+    "price": 110.82
+  },
+  {
+    "city": "Chandauli",
+    "price": 101.82
+  },
+  {
+    "city": "Chandel",
+    "price": 107.31
+  },
+  {
+    "city": "Chandigarh",
+    "price": 101.54
+  },
+  {
+    "city": "Chandrapur",
+    "price": 112.58
+  },
+  {
+    "city": "Changlang",
+    "price": 99.69
+  },
+  {
+    "city": "Charaideo",
+    "price": 106.33
+  },
+  {
+    "city": "Charki Dadri",
+    "price": 103.09
+  },
+  {
+    "city": "Chatra",
+    "price": 106.74
+  },
+  {
+    "city": "Chennai",
+    "price": 107.76
+  },
+  {
+    "city": "Chhatarpur",
+    "price": 116.03
+  },
+  {
+    "city": "Chhindware",
+    "price": 116.02
+  },
+  {
+    "city": "Chhotaudepur",
+    "price": 102.04
+  },
+  {
+    "city": "Chickmagaluru",
+    "price": 110.82
+  },
+  {
+    "city": "Chikkaballapura",
+    "price": 111.68
+  },
+  {
+    "city": "Chirang",
+    "price": 101.31
+  },
+  {
+    "city": "Chitradurga",
+    "price": 112.09
+  },
+  {
+    "city": "Chitrakut",
+    "price": 102.96
+  },
+  {
+    "city": "Chittoor",
+    "price": 117.51
+  },
+  {
+    "city": "Chittorgarh",
+    "price": 112.3
+  },
+  {
+    "city": "Churachandpur",
+    "price": 107.32
+  },
+  {
+    "city": "Churu",
+    "price": 114.15
+  },
+  {
+    "city": "Coimbatore",
+    "price": 108.63
+  },
+  {
+    "city": "Cooch Behar",
+    "price": 113.59
+  },
+  {
+    "city": "Cuddalore",
+    "price": 109.12
+  },
+  {
+    "city": "Cuddapah",
+    "price": 116.5
+  },
+  {
+    "city": "Cuttack",
+    "price": 109.2
+  },
+  {
+    "city": "Dahod",
+    "price": 102.49
+  },
+  {
+    "city": "Dakshin Dinajpur",
+    "price": 114.17
+  },
+  {
+    "city": "Dakshin Kannad",
+    "price": 110.1
+  },
+  {
+    "city": "Daman",
+    "price": 99.44
+  },
+  {
+    "city": "Damoh",
+    "price": 115.21
+  },
+  {
+    "city": "Dantewada",
+    "price": 108.61
+  },
+  {
+    "city": "Darbhanga",
+    "price": 114.83
+  },
+  {
+    "city": "Darjeeling",
+    "price": 113.18
+  },
+  {
+    "city": "Darrang",
+    "price": 106.51
+  },
+  {
+    "city": "Datia",
+    "price": 115.58
+  },
+  {
+    "city": "Dausa",
+    "price": 113.71
+  },
+  {
+    "city": "Davangere",
+    "price": 112.04
+  },
+  {
+    "city": "Dehradun",
+    "price": 99.54
+  },
+  {
+    "city": "Delhi Shahdara",
+    "price": 102.12
+  },
+  {
+    "city": "Deoghar",
+    "price": 104.99
+  },
+  {
+    "city": "Deoria",
+    "price": 101.65
+  },
+  {
+    "city": "Devbhumi Dwarka",
+    "price": 102.36
+  },
+  {
+    "city": "Dewas",
+    "price": 114.58
+  },
+  {
+    "city": "Dhalai",
+    "price": 103.94
+  },
+  {
+    "city": "Dhamtari",
+    "price": 108.61
+  },
+  {
+    "city": "Dhanbad",
+    "price": 105.66
+  },
+  {
+    "city": "Dhar",
+    "price": 115.43
+  },
+  {
+    "city": "Dharmapuri",
+    "price": 109.24
+  },
+  {
+    "city": "Dharwad",
+    "price": 110.65
+  },
+  {
+    "city": "Dhaulpur",
+    "price": 113.41
+  },
+  {
+    "city": "Dhemaji",
+    "price": 106.94
+  },
+  {
+    "city": "Dhenkanal",
+    "price": 109.78
+  },
+  {
+    "city": "Dhuburi",
+    "price": 106.33
+  },
+  {
+    "city": "Dhule",
+    "price": 112.19
+  },
+  {
+    "city": "Dibrugarh",
+    "price": 101.31
+  },
+  {
+    "city": "Dima Hasao",
+    "price": 106.56
+  },
+  {
+    "city": "Dimapur",
+    "price": 103.67
+  },
+  {
+    "city": "Dindigul",
+    "price": 108.39
+  },
+  {
+    "city": "Dindori",
+    "price": 115.79
+  },
+  {
+    "city": "Diu",
+    "price": 100.46
+  },
+  {
+    "city": "Doda",
+    "price": 104.37
+  },
+  {
+    "city": "Dumka",
+    "price": 105.72
+  },
+  {
+    "city": "Dungarpur",
+    "price": 114.15
+  },
+  {
+    "city": "Durg",
+    "price": 109.74
+  },
+  {
+    "city": "East Champaran",
+    "price": 114.16
+  },
+  {
+    "city": "East Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "East District",
+    "price": 110.8
+  },
+  {
+    "city": "East Garo Hills",
+    "price": 102.09
+  },
+  {
+    "city": "East Godavari",
+    "price": 117.61
+  },
+  {
+    "city": "East Imphal",
+    "price": 106.9
+  },
+  {
+    "city": "East Jaintia Hills",
+    "price": 102.64
+  },
+  {
+    "city": "East Khameng",
+    "price": 99.69
+  },
+  {
+    "city": "East Khasi Hills",
+    "price": 100.6
+  },
+  {
+    "city": "East Siang",
+    "price": 99.69
+  },
+  {
+    "city": "East Singhbhum",
+    "price": 105.28
+  },
+  {
+    "city": "Ernakulam",
+    "price": 113.53
+  },
+  {
+    "city": "Erode",
+    "price": 108.67
+  },
+  {
+    "city": "Etah",
+    "price": 102
+  },
+  {
+    "city": "Etawah",
+    "price": 102.29
+  },
+  {
+    "city": "Faizabad",
+    "price": 102.4
+  },
+  {
+    "city": "Faridabad",
+    "price": 103.35
+  },
+  {
+    "city": "Faridkot",
+    "price": 104.92
+  },
+  {
+    "city": "Farrukkhabad",
+    "price": 102.61
+  },
+  {
+    "city": "Fatehabad",
+    "price": 103.66
+  },
+  {
+    "city": "Fatehgarh Sahib",
+    "price": 105.61
+  },
+  {
+    "city": "Fatehpur",
+    "price": 102.39
+  },
+  {
+    "city": "Fazilka",
+    "price": 105.47
+  },
+  {
+    "city": "Firozabad",
+    "price": 102.04
+  },
+  {
+    "city": "Firozpur",
+    "price": 105.36
+  },
+  {
+    "city": "Gadag",
+    "price": 111.22
+  },
+  {
+    "city": "Gadchiroli",
+    "price": 112.95
+  },
+  {
+    "city": "Gajapati",
+    "price": 110.49
+  },
+  {
+    "city": "Ganderbal",
+    "price": 108.41
+  },
+  {
+    "city": "Gandhinagar",
+    "price": 102.04
+  },
+  {
+    "city": "Ganganagar",
+    "price": 114.15
+  },
+  {
+    "city": "Gangtok",
+    "price": 110.8
+  },
+  {
+    "city": "Ganjam",
+    "price": 110.45
+  },
+  {
+    "city": "Garhwa",
+    "price": 106.89
+  },
+  {
+    "city": "Gariyaband",
+    "price": 108.4
+  },
+  {
+    "city": "Gautam Budh Nagar",
+    "price": 102.09
+  },
+  {
+    "city": "Gaya",
+    "price": 114.99
+  },
+  {
+    "city": "Ghaziabad",
+    "price": 101.88
+  },
+  {
+    "city": "Ghazipur",
+    "price": 102.39
+  },
+  {
+    "city": "Gir Somnath",
+    "price": 102.66
+  },
+  {
+    "city": "Giridih",
+    "price": 105.83
+  },
+  {
+    "city": "Goalpara",
+    "price": 106.64
+  },
+  {
+    "city": "Godda",
+    "price": 106.59
+  },
+  {
+    "city": "Golaghat",
+    "price": 107
+  },
+  {
+    "city": "Gomati",
+    "price": 105.41
+  },
+  {
+    "city": "Gonda",
+    "price": 101.77
+  },
+  {
+    "city": "Gondia",
+    "price": 113.04
+  },
+  {
+    "city": "Gopalganj",
+    "price": 114.31
+  },
+  {
+    "city": "Gorakhpur",
+    "price": 102.13
+  },
+  {
+    "city": "Greater Mumbai",
+    "price": 111.21
+  },
+  {
+    "city": "Gulbarga",
+    "price": 110.66
+  },
+  {
+    "city": "Gumla",
+    "price": 105.84
+  },
+  {
+    "city": "Guna",
+    "price": 115.32
+  },
+  {
+    "city": "Guntur",
+    "price": 116.7
+  },
+  {
+    "city": "Gurdaspur",
+    "price": 105.3
+  },
+  {
+    "city": "Gurgaon",
+    "price": 102.97
+  },
+  {
+    "city": "Guwahati",
+    "price": 106.51
+  },
+  {
+    "city": "Gwalior",
+    "price": 114.48
+  },
+  {
+    "city": "Hailakandi",
+    "price": 106.91
+  },
+  {
+    "city": "Hamirpur",
+    "price": 101.45
+  },
+  {
+    "city": "Hanumangarh",
+    "price": 114.15
+  },
+  {
+    "city": "Hapur",
+    "price": 101.77
+  },
+  {
+    "city": "Harda",
+    "price": 114.75
+  },
+  {
+    "city": "Hardoi",
+    "price": 102.55
+  },
+  {
+    "city": "Haridwar",
+    "price": 101.55
+  },
+  {
+    "city": "Hassan",
+    "price": 111.23
+  },
+  {
+    "city": "Hathras",
+    "price": 101.78
+  },
+  {
+    "city": "Haveri",
+    "price": 111.45
+  },
+  {
+    "city": "Hazaribagh",
+    "price": 106.01
+  },
+  {
+    "city": "Hingoli",
+    "price": 113.17
+  },
+  {
+    "city": "Hissar",
+    "price": 103.78
+  },
+  {
+    "city": "Hojai",
+    "price": 106.51
+  },
+  {
+    "city": "Hooghly",
+    "price": 113.77
+  },
+  {
+    "city": "Hoshangabad",
+    "price": 114.27
+  },
+  {
+    "city": "Hoshiarpur",
+    "price": 104.83
+  },
+  {
+    "city": "Howrah",
+    "price": 113.5
+  },
+  {
+    "city": "Hyderabad",
+    "price": 116.15
+  },
+  {
+    "city": "Idukki",
+    "price": 115.33
+  },
+  {
+    "city": "Imphal",
+    "price": 106.9
+  },
+  {
+    "city": "Indore",
+    "price": 114.58
+  },
+  {
+    "city": "Itanagar",
+    "price": 99.64
+  },
+  {
+    "city": "Jabalpur",
+    "price": 116.17
+  },
+  {
+    "city": "Jagatsinghpur",
+    "price": 109.07
+  },
+  {
+    "city": "Jagitial",
+    "price": 116.65
+  },
+  {
+    "city": "Jaintia Hills",
+    "price": 102.64
+  },
+  {
+    "city": "Jaipur",
+    "price": 113.19
+  },
+  {
+    "city": "Jaisalmer",
+    "price": 114.16
+  },
+  {
+    "city": "Jajpur",
+    "price": 109.25
+  },
+  {
+    "city": "Jalandhar",
+    "price": 104.82
+  },
+  {
+    "city": "Jalaun",
+    "price": 102.36
+  },
+  {
+    "city": "Jalgaon",
+    "price": 112.6
+  },
+  {
+    "city": "Jalna",
+    "price": 113.21
+  },
+  {
+    "city": "Jalor",
+    "price": 113.39
+  },
+  {
+    "city": "Jalpaiguri",
+    "price": 113.6
+  },
+  {
+    "city": "Jammu",
+    "price": 104.13
+  },
+  {
+    "city": "Jamnagar",
+    "price": 102.31
+  },
+  {
+    "city": "Jamtara",
+    "price": 105.84
+  },
+  {
+    "city": "Jamui",
+    "price": 114.54
+  },
+  {
+    "city": "Jangaon",
+    "price": 115.72
+  },
+  {
+    "city": "Janjgir",
+    "price": 108.61
+  },
+  {
+    "city": "Jashpur",
+    "price": 109.73
+  },
+  {
+    "city": "Jaunpur",
+    "price": 103.1
+  },
+  {
+    "city": "Jayashankar Bhupalpa",
+    "price": 116.69
+  },
+  {
+    "city": "Jehanabad",
+    "price": 114.56
+  },
+  {
+    "city": "Jhabua",
+    "price": 115.58
+  },
+  {
+    "city": "Jhajjar",
+    "price": 102.97
+  },
+  {
+    "city": "Jhalawar",
+    "price": 113.04
+  },
+  {
+    "city": "Jhansi",
+    "price": 102.81
+  },
+  {
+    "city": "Jhargram",
+    "price": 114.36
+  },
+  {
+    "city": "Jharsuguda",
+    "price": 108.99
+  },
+  {
+    "city": "Jhunjhunu",
+    "price": 114.15
+  },
+  {
+    "city": "Jind",
+    "price": 102.97
+  },
+  {
+    "city": "Jiribam",
+    "price": 108.84
+  },
+  {
+    "city": "Jodhpur",
+    "price": 112.49
+  },
+  {
+    "city": "Jogulamba Gadwal",
+    "price": 117.07
+  },
+  {
+    "city": "Jorhat",
+    "price": 107.77
+  },
+  {
+    "city": "Junagadh",
+    "price": 102.66
+  },
+  {
+    "city": "Kaimur",
+    "price": 113.78
+  },
+  {
+    "city": "Kaithal",
+    "price": 102.96
+  },
+  {
+    "city": "Kakching",
+    "price": 107.21
+  },
+  {
+    "city": "Kalahandi",
+    "price": 110.49
+  },
+  {
+    "city": "Kalimpong",
+    "price": 114.29
+  },
+  {
+    "city": "Kamareddy",
+    "price": 116.77
+  },
+  {
+    "city": "Kamrup",
+    "price": 106.51
+  },
+  {
+    "city": "Kamrup Metro",
+    "price": 106.51
+  },
+  {
+    "city": "Kanchipuram",
+    "price": 107.87
+  },
+  {
+    "city": "Kandhamal",
+    "price": 110.55
+  },
+  {
+    "city": "Kangpokpi",
+    "price": 107.87
+  },
+  {
+    "city": "Kangra",
+    "price": 101.93
+  },
+  {
+    "city": "Kanker",
+    "price": 108.61
+  },
+  {
+    "city": "Kannauj",
+    "price": 102.72
+  },
+  {
+    "city": "Kanniyakumari",
+    "price": 108.68
+  },
+  {
+    "city": "Kannur",
+    "price": 114.59
+  },
+  {
+    "city": "Kanpur Rural",
+    "price": 101.82
+  },
+  {
+    "city": "Kanpur Urban",
+    "price": 101.82
+  },
+  {
+    "city": "Kapurthala",
+    "price": 104.79
+  },
+  {
+    "city": "Karaikal",
+    "price": 103.32
+  },
+  {
+    "city": "Karauli",
+    "price": 113.13
+  },
+  {
+    "city": "Karbi Anglong",
+    "price": 106.37
+  },
+  {
+    "city": "Kargil",
+    "price": 108.73
+  },
+  {
+    "city": "Karimganj",
+    "price": 106.5
+  },
+  {
+    "city": "Karimnagar",
+    "price": 116.4
+  },
+  {
+    "city": "Karnal",
+    "price": 102.22
+  },
+  {
+    "city": "Karur",
+    "price": 109.1
+  },
+  {
+    "city": "Kasaragod",
+    "price": 115.5
+  },
+  {
+    "city": "Kashi Ram Nagar",
+    "price": 102
+  },
+  {
+    "city": "Kathua",
+    "price": 104.75
+  },
+  {
+    "city": "Katihar",
+    "price": 113.92
+  },
+  {
+    "city": "Katni",
+    "price": 115.35
+  },
+  {
+    "city": "Kaushambi",
+    "price": 102.31
+  },
+  {
+    "city": "Kawardha",
+    "price": 109.74
+  },
+  {
+    "city": "Kendrapara",
+    "price": 108.78
+  },
+  {
+    "city": "Keonjhar",
+    "price": 110.54
+  },
+  {
+    "city": "Khagaria",
+    "price": 114.46
+  },
+  {
+    "city": "Khammam",
+    "price": 115.72
+  },
+  {
+    "city": "Khandwa",
+    "price": 115.79
+  },
+  {
+    "city": "Khargone",
+    "price": 116.02
+  },
+  {
+    "city": "Kheda",
+    "price": 101.79
+  },
+  {
+    "city": "Khordha",
+    "price": 108.97
+  },
+  {
+    "city": "Khowai",
+    "price": 105
+  },
+  {
+    "city": "Khunti",
+    "price": 106.19
+  },
+  {
+    "city": "Kinnaur",
+    "price": 103.19
+  },
+  {
+    "city": "Kiphere",
+    "price": 105.95
+  },
+  {
+    "city": "Kishanganj",
+    "price": 114.24
+  },
+  {
+    "city": "Kishtwar",
+    "price": 104.37
+  },
+  {
+    "city": "Kodagu",
+    "price": 112.1
+  },
+  {
+    "city": "Koderma",
+    "price": 106.25
+  },
+  {
+    "city": "Kohima",
+    "price": 104.9
+  },
+  {
+    "city": "Kokrajhar",
+    "price": 105.73
+  },
+  {
+    "city": "Kolar",
+    "price": 111.37
+  },
+  {
+    "city": "Kolasib",
+    "price": 105.29
+  },
+  {
+    "city": "Kolhapur",
+    "price": 112.6
+  },
+  {
+    "city": "Kolkata",
+    "price": 113.51
+  },
+  {
+    "city": "Kollam",
+    "price": 114.8
+  },
+  {
+    "city": "Komram Bheem Asifaba",
+    "price": 116.69
+  },
+  {
+    "city": "Kondagaon",
+    "price": 109.69
+  },
+  {
+    "city": "Koppal",
+    "price": 111.71
+  },
+  {
+    "city": "Koraput",
+    "price": 110.49
+  },
+  {
+    "city": "Korba",
+    "price": 108.54
+  },
+  {
+    "city": "Koria",
+    "price": 109.73
+  },
+  {
+    "city": "Kota",
+    "price": 112.21
+  },
+  {
+    "city": "Kottayam",
+    "price": 108.6
+  },
+  {
+    "city": "Kozhikode",
+    "price": 113.79
+  },
+  {
+    "city": "Krishna",
+    "price": 117.68
+  },
+  {
+    "city": "Krishnagiri",
+    "price": 109.45
+  },
+  {
+    "city": "Kulgam",
+    "price": 106.17
+  },
+  {
+    "city": "Kullu",
+    "price": 103.2
+  },
+  {
+    "city": "Kupwara",
+    "price": 109.17
+  },
+  {
+    "city": "Kurnool",
+    "price": 118.34
+  },
+  {
+    "city": "Kurukshetra",
+    "price": 102.75
+  },
+  {
+    "city": "Kushinagar",
+    "price": 102.15
+  },
+  {
+    "city": "Kutch",
+    "price": 101.74
+  },
+  {
+    "city": "Lahul And Spiti",
+    "price": 103.2
+  },
+  {
+    "city": "Lakhimpur Kheri",
+    "price": 102.54
+  },
+  {
+    "city": "Lakhisarai",
+    "price": 115.06
+  },
+  {
+    "city": "Lalitpur",
+    "price": 102.9
+  },
+  {
+    "city": "Latehar",
+    "price": 106.95
+  },
+  {
+    "city": "Latur",
+    "price": 112.61
+  },
+  {
+    "city": "Lawngtlai",
+    "price": 106.96
+  },
+  {
+    "city": "Leh",
+    "price": 106.17
+  },
+  {
+    "city": "Lohardaga",
+    "price": 106.24
+  },
+  {
+    "city": "Lohit",
+    "price": 99.64
+  },
+  {
+    "city": "Longding",
+    "price": 99.69
+  },
+  {
+    "city": "Longleng",
+    "price": 105.53
+  },
+  {
+    "city": "Lower Dibang Valley",
+    "price": 99.68
+  },
+  {
+    "city": "Lower Subansiri",
+    "price": 99.69
+  },
+  {
+    "city": "Lucknow",
+    "price": 102.23
+  },
+  {
+    "city": "Ludhiana",
+    "price": 105.79
+  },
+  {
+    "city": "Lunglei",
+    "price": 106.93
+  },
+  {
+    "city": "Madhepura",
+    "price": 114.5
+  },
+  {
+    "city": "Madhubani",
+    "price": 113.65
+  },
+  {
+    "city": "Madurai",
+    "price": 108.5
+  },
+  {
+    "city": "Mahabubabad",
+    "price": 115.87
+  },
+  {
+    "city": "Mahabubnagar",
+    "price": 117.12
+  },
+  {
+    "city": "Maharajganj",
+    "price": 102.51
+  },
+  {
+    "city": "Mahasamund",
+    "price": 109.69
+  },
+  {
+    "city": "Mahe",
+    "price": 103.58
+  },
+  {
+    "city": "Mahendragarh",
+    "price": 102.68
+  },
+  {
+    "city": "Mahisagar",
+    "price": 102.96
+  },
+  {
+    "city": "Mahoba",
+    "price": 103.12
+  },
+  {
+    "city": "Mainpuri",
+    "price": 102.2
+  },
+  {
+    "city": "Majuli",
+    "price": 105.73
+  },
+  {
+    "city": "Malappuram",
+    "price": 114.03
+  },
+  {
+    "city": "Malda",
+    "price": 113.26
+  },
+  {
+    "city": "Malkangiri",
+    "price": 110.67
+  },
+  {
+    "city": "Mamit",
+    "price": 106.95
+  },
+  {
+    "city": "Mancherial",
+    "price": 116.69
+  },
+  {
+    "city": "Mandi",
+    "price": 103.19
+  },
+  {
+    "city": "Mandla",
+    "price": 116.02
+  },
+  {
+    "city": "Mandsaur",
+    "price": 115.93
+  },
+  {
+    "city": "Mandya",
+    "price": 110.73
+  },
+  {
+    "city": "Mansa",
+    "price": 105.02
+  },
+  {
+    "city": "Mathura",
+    "price": 101.44
+  },
+  {
+    "city": "Maunathbhanjan",
+    "price": 102.99
+  },
+  {
+    "city": "Mayurbhanj",
+    "price": 109.43
+  },
+  {
+    "city": "Medak",
+    "price": 115.87
+  },
+  {
+    "city": "Medchal Malkajgiri",
+    "price": 116.15
+  },
+  {
+    "city": "Meerut",
+    "price": 101.99
+  },
+  {
+    "city": "Mehsana",
+    "price": 102.1
+  },
+  {
+    "city": "Mewat",
+    "price": 102.82
+  },
+  {
+    "city": "Mirzapur",
+    "price": 102.45
+  },
+  {
+    "city": "Moga",
+    "price": 105.69
+  },
+  {
+    "city": "Mokokchung",
+    "price": 105.92
+  },
+  {
+    "city": "Mon",
+    "price": 105.8
+  },
+  {
+    "city": "Moradabad",
+    "price": 102.11
+  },
+  {
+    "city": "Morbi",
+    "price": 102.16
+  },
+  {
+    "city": "Morena",
+    "price": 116.02
+  },
+  {
+    "city": "Morigaon",
+    "price": 106.59
+  },
+  {
+    "city": "Muktsar",
+    "price": 105.15
+  },
+  {
+    "city": "Mumbai",
+    "price": 111.21
+  },
+  {
+    "city": "Mungeli",
+    "price": 109.74
+  },
+  {
+    "city": "Munger",
+    "price": 115.06
+  },
+  {
+    "city": "Murshidabad",
+    "price": 114.78
+  },
+  {
+    "city": "Muzaffarnagar",
+    "price": 103.29
+  },
+  {
+    "city": "Muzaffarpur",
+    "price": 114.67
+  },
+  {
+    "city": "Mysore",
+    "price": 110.44
+  },
+  {
+    "city": "Nabarangapur",
+    "price": 110.5
+  },
+  {
+    "city": "Nadia",
+    "price": 114.01
+  },
+  {
+    "city": "Nadiad",
+    "price": 102.16
+  },
+  {
+    "city": "Nagaon",
+    "price": 106.78
+  },
+  {
+    "city": "Nagapattinam",
+    "price": 109.47
+  },
+  {
+    "city": "Nagarkurnool",
+    "price": 117.03
+  },
+  {
+    "city": "Nagaur",
+    "price": 114.17
+  },
+  {
+    "city": "Nagpur",
+    "price": 111.72
+  },
+  {
+    "city": "Nainital",
+    "price": 100.05
+  },
+  {
+    "city": "Nalanda",
+    "price": 114.72
+  },
+  {
+    "city": "Nalbari",
+    "price": 106.29
+  },
+  {
+    "city": "Nalgonda",
+    "price": 116.04
+  },
+  {
+    "city": "Namakkal",
+    "price": 108.7
+  },
+  {
+    "city": "Nanded",
+    "price": 113.18
+  },
+  {
+    "city": "Nandurbar",
+    "price": 112.48
+  },
+  {
+    "city": "Narmada",
+    "price": 101.87
+  },
+  {
+    "city": "Narsimhapur",
+    "price": 116.03
+  },
+  {
+    "city": "Nashik",
+    "price": 112.24
+  },
+  {
+    "city": "Navsari",
+    "price": 102.49
+  },
+  {
+    "city": "Nawada",
+    "price": 114.39
+  },
+  {
+    "city": "Nayagarh",
+    "price": 109.15
+  },
+  {
+    "city": "Neemuch",
+    "price": 114.46
+  },
+  {
+    "city": "Nellore",
+    "price": 116.62
+  },
+  {
+    "city": "New Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "Nicobar",
+    "price": 88.66
+  },
+  {
+    "city": "Nilgiris",
+    "price": 109.62
+  },
+  {
+    "city": "Nirmal",
+    "price": 117.06
+  },
+  {
+    "city": "Nizamabad",
+    "price": 117.07
+  },
+  {
+    "city": "Noida",
+    "price": 101.96
+  },
+  {
+    "city": "Noney",
+    "price": 108.33
+  },
+  {
+    "city": "North 24 Parganas",
+    "price": 113.54
+  },
+  {
+    "city": "North And Middle Andaman",
+    "price": 88.66
+  },
+  {
+    "city": "North Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "North District",
+    "price": 102.12
+  },
+  {
+    "city": "North East Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "North Garo Hills",
+    "price": 101.27
+  },
+  {
+    "city": "North Goa",
+    "price": 104.06
+  },
+  {
+    "city": "North Tripura",
+    "price": 103.41
+  },
+  {
+    "city": "North West Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "Nuaparha",
+    "price": 110.49
+  },
+  {
+    "city": "Osmanabad",
+    "price": 112.45
+  },
+  {
+    "city": "Pakur",
+    "price": 106.14
+  },
+  {
+    "city": "Palakkad",
+    "price": 114.55
+  },
+  {
+    "city": "Palamau",
+    "price": 106.95
+  },
+  {
+    "city": "Palghar",
+    "price": 112.04
+  },
+  {
+    "city": "Pali",
+    "price": 113.69
+  },
+  {
+    "city": "Palwal",
+    "price": 103.02
+  },
+  {
+    "city": "Panch Mahal",
+    "price": 101.97
+  },
+  {
+    "city": "Panchkula",
+    "price": 103.14
+  },
+  {
+    "city": "Panipat",
+    "price": 102.52
+  },
+  {
+    "city": "Panjim",
+    "price": 104
+  },
+  {
+    "city": "Panna",
+    "price": 115.84
+  },
+  {
+    "city": "Papumpare",
+    "price": 99.69
+  },
+  {
+    "city": "Parbhani",
+    "price": 113.16
+  },
+  {
+    "city": "Paschim Bardhaman",
+    "price": 113.9
+  },
+  {
+    "city": "Paschim Medinipur",
+    "price": 113.97
+  },
+  {
+    "city": "Patan",
+    "price": 101.6
+  },
+  {
+    "city": "Pathanamthitta",
+    "price": 114.52
+  },
+  {
+    "city": "Pathankot",
+    "price": 105.68
+  },
+  {
+    "city": "Patiala",
+    "price": 105.69
+  },
+  {
+    "city": "Patna",
+    "price": 113.59
+  },
+  {
+    "city": "Pauri",
+    "price": 101.79
+  },
+  {
+    "city": "Peddapalli",
+    "price": 116.24
+  },
+  {
+    "city": "Perambalur",
+    "price": 109.01
+  },
+  {
+    "city": "Peren",
+    "price": 104.12
+  },
+  {
+    "city": "Phek",
+    "price": 104.96
+  },
+  {
+    "city": "Pherzawl",
+    "price": 107.32
+  },
+  {
+    "city": "Pilibhit",
+    "price": 102.25
+  },
+  {
+    "city": "Pithoragarh",
+    "price": 101.75
+  },
+  {
+    "city": "Pondicherry",
+    "price": 103.58
+  },
+  {
+    "city": "Poonch",
+    "price": 106.17
+  },
+  {
+    "city": "Porbandar",
+    "price": 102.44
+  },
+  {
+    "city": "Port Blair",
+    "price": 88.66
+  },
+  {
+    "city": "Prakasam",
+    "price": 117.54
+  },
+  {
+    "city": "Pratapgarh",
+    "price": 102.09
+  },
+  {
+    "city": "Pudukkottai",
+    "price": 108.3
+  },
+  {
+    "city": "Pulwama",
+    "price": 106.14
+  },
+  {
+    "city": "Pune",
+    "price": 111.9
+  },
+  {
+    "city": "Purba Bardhaman",
+    "price": 114.01
+  },
+  {
+    "city": "Purba Medinipur",
+    "price": 113.61
+  },
+  {
+    "city": "Puri",
+    "price": 109.27
+  },
+  {
+    "city": "Purnia",
+    "price": 114.1
+  },
+  {
+    "city": "Purulia",
+    "price": 114
+  },
+  {
+    "city": "Raebareli",
+    "price": 103.14
+  },
+  {
+    "city": "Raichur",
+    "price": 112.07
+  },
+  {
+    "city": "Raigarh",
+    "price": 108.4
+  },
+  {
+    "city": "Raipur",
+    "price": 108.97
+  },
+  {
+    "city": "Raisen",
+    "price": 115.58
+  },
+  {
+    "city": "Rajanna Sircilla",
+    "price": 115.81
+  },
+  {
+    "city": "Rajgarh",
+    "price": 116.03
+  },
+  {
+    "city": "Rajkot",
+    "price": 101.59
+  },
+  {
+    "city": "Rajnandgaon",
+    "price": 109.7
+  },
+  {
+    "city": "Rajouri",
+    "price": 105.73
+  },
+  {
+    "city": "Rajsamand",
+    "price": 113.18
+  },
+  {
+    "city": "Ramanagara",
+    "price": 111.11
+  },
+  {
+    "city": "Ramanathapuram",
+    "price": 108.94
+  },
+  {
+    "city": "Ramban",
+    "price": 104.37
+  },
+  {
+    "city": "Ramgarh",
+    "price": 106.08
+  },
+  {
+    "city": "Rampur",
+    "price": 102.51
+  },
+  {
+    "city": "Ranchi",
+    "price": 106.19
+  },
+  {
+    "city": "Rangareddi",
+    "price": 115.73
+  },
+  {
+    "city": "Ratlam",
+    "price": 116.03
+  },
+  {
+    "city": "Ratnagiri",
+    "price": 113.17
+  },
+  {
+    "city": "Rayagada",
+    "price": 110.5
+  },
+  {
+    "city": "Reasi",
+    "price": 106.17
+  },
+  {
+    "city": "Rewa",
+    "price": 114.64
+  },
+  {
+    "city": "Rewari",
+    "price": 102.58
+  },
+  {
+    "city": "Ri Bhoi",
+    "price": 100.69
+  },
+  {
+    "city": "Rohtak",
+    "price": 103.11
+  },
+  {
+    "city": "Rohtas",
+    "price": 113.78
+  },
+  {
+    "city": "Rudraprayag",
+    "price": 101.79
+  },
+  {
+    "city": "Rupnagar",
+    "price": 105.78
+  },
+  {
+    "city": "Sabar Kantha",
+    "price": 102.51
+  },
+  {
+    "city": "Sagar",
+    "price": 115.59
+  },
+  {
+    "city": "Saharanpur",
+    "price": 102.89
+  },
+  {
+    "city": "Saharsa",
+    "price": 114.14
+  },
+  {
+    "city": "Sahibganj",
+    "price": 106.78
+  },
+  {
+    "city": "Saiha",
+    "price": 106.93
+  },
+  {
+    "city": "Salem",
+    "price": 108.6
+  },
+  {
+    "city": "Samastipur",
+    "price": 113.37
+  },
+  {
+    "city": "Samba",
+    "price": 104.34
+  },
+  {
+    "city": "Sambalpur",
+    "price": 109.63
+  },
+  {
+    "city": "Sambhal",
+    "price": 102.26
+  },
+  {
+    "city": "Sangareddy",
+    "price": 116.1
+  },
+  {
+    "city": "Sangli",
+    "price": 112.13
+  },
+  {
+    "city": "Sangrur",
+    "price": 104.75
+  },
+  {
+    "city": "Sant Kabir Nagar",
+    "price": 102.53
+  },
+  {
+    "city": "Sant Ravi Nagar",
+    "price": 102.53
+  },
+  {
+    "city": "Saran",
+    "price": 114.14
+  },
+  {
+    "city": "Sas Nagar",
+    "price": 105.61
+  },
+  {
+    "city": "Satara",
+    "price": 111.88
+  },
+  {
+    "city": "Satna",
+    "price": 114.41
+  },
+  {
+    "city": "Sawai Madhopur",
+    "price": 114.25
+  },
+  {
+    "city": "Sehore",
+    "price": 115.47
+  },
+  {
+    "city": "Senapati",
+    "price": 107.87
+  },
+  {
+    "city": "Seoni",
+    "price": 114.13
+  },
+  {
+    "city": "Sepahijhala",
+    "price": 104.96
+  },
+  {
+    "city": "Seraikela",
+    "price": 105.19
+  },
+  {
+    "city": "Serchhip",
+    "price": 106.94
+  },
+  {
+    "city": "Shahdol",
+    "price": 116.02
+  },
+  {
+    "city": "Shahid Bhagat Singh Nagar",
+    "price": 104.82
+  },
+  {
+    "city": "Shahjahanpur",
+    "price": 101.73
+  },
+  {
+    "city": "Shajapur",
+    "price": 114.32
+  },
+  {
+    "city": "Shamli",
+    "price": 102.2
+  },
+  {
+    "city": "Sheikhpura",
+    "price": 114.24
+  },
+  {
+    "city": "Sheohar",
+    "price": 114.27
+  },
+  {
+    "city": "Sheopur",
+    "price": 115.98
+  },
+  {
+    "city": "Shillong",
+    "price": 102.64
+  },
+  {
+    "city": "Shimla",
+    "price": 103.15
+  },
+  {
+    "city": "Shimoga",
+    "price": 110.53
+  },
+  {
+    "city": "Shivpuri",
+    "price": 116.02
+  },
+  {
+    "city": "Shopian",
+    "price": 106.17
+  },
+  {
+    "city": "Shravasti",
+    "price": 103.01
+  },
+  {
+    "city": "Sibsagar",
+    "price": 107.77
+  },
+  {
+    "city": "Siddipet",
+    "price": 115.81
+  },
+  {
+    "city": "Sidharthnagar",
+    "price": 103.06
+  },
+  {
+    "city": "Sidhi",
+    "price": 115.23
+  },
+  {
+    "city": "Sikar",
+    "price": 113.57
+  },
+  {
+    "city": "Silvassa",
+    "price": 99.63
+  },
+  {
+    "city": "Simdega",
+    "price": 106.04
+  },
+  {
+    "city": "Sindhudurg",
+    "price": 113.17
+  },
+  {
+    "city": "Singrauli",
+    "price": 115.54
+  },
+  {
+    "city": "Sirmaur",
+    "price": 102.81
+  },
+  {
+    "city": "Sirohi",
+    "price": 114.14
+  },
+  {
+    "city": "Sirsa",
+    "price": 103.91
+  },
+  {
+    "city": "Sitamarhi",
+    "price": 113.73
+  },
+  {
+    "city": "Sitapur",
+    "price": 102.54
+  },
+  {
+    "city": "Sivaganga",
+    "price": 108.71
+  },
+  {
+    "city": "Siwan",
+    "price": 114.83
+  },
+  {
+    "city": "Solan",
+    "price": 102.26
+  },
+  {
+    "city": "Solapur",
+    "price": 111.85
+  },
+  {
+    "city": "Sonapur",
+    "price": 110.57
+  },
+  {
+    "city": "Sonbhadra",
+    "price": 102.87
+  },
+  {
+    "city": "Sonepat",
+    "price": 102.72
+  },
+  {
+    "city": "Sonitpur",
+    "price": 105.73
+  },
+  {
+    "city": "South 24 Parganas",
+    "price": 113.51
+  },
+  {
+    "city": "South Andaman",
+    "price": 88.66
+  },
+  {
+    "city": "South Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "South District",
+    "price": 110.8
+  },
+  {
+    "city": "South East Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "South Garo Hills",
+    "price": 102.34
+  },
+  {
+    "city": "South Goa",
+    "price": 104.1
+  },
+  {
+    "city": "South Tripura",
+    "price": 105.41
+  },
+  {
+    "city": "South West Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "Southwest Khasi Hils",
+    "price": 102.65
+  },
+  {
+    "city": "Srikakulam",
+    "price": 117.52
+  },
+  {
+    "city": "Srinagar",
+    "price": 108.41
+  },
+  {
+    "city": "Sukma",
+    "price": 108.97
+  },
+  {
+    "city": "Sultanpur",
+    "price": 103.5
+  },
+  {
+    "city": "Sundargarh",
+    "price": 110.19
+  },
+  {
+    "city": "Supaul",
+    "price": 114.36
+  },
+  {
+    "city": "Surajpur",
+    "price": 109.69
+  },
+  {
+    "city": "Surat",
+    "price": 101.82
+  },
+  {
+    "city": "Surendranagar",
+    "price": 102.53
+  },
+  {
+    "city": "Surguja",
+    "price": 108.28
+  },
+  {
+    "city": "Suryapet",
+    "price": 115.45
+  },
+  {
+    "city": "Tamenglong",
+    "price": 108.33
+  },
+  {
+    "city": "Tapi",
+    "price": 102.33
+  },
+  {
+    "city": "Tarn Taran Sahib",
+    "price": 105.56
+  },
+  {
+    "city": "Tawang",
+    "price": 97.96
+  },
+  {
+    "city": "Tehri Garhwal",
+    "price": 101.48
+  },
+  {
+    "city": "Tengnoupal",
+    "price": 107.31
+  },
+  {
+    "city": "Thane",
+    "price": 111.31
+  },
+  {
+    "city": "Thanjavur",
+    "price": 108.85
+  },
+  {
+    "city": "The Dangs",
+    "price": 102.92
+  },
+  {
+    "city": "Theni",
+    "price": 109.75
+  },
+  {
+    "city": "Thiruvallur",
+    "price": 108.91
+  },
+  {
+    "city": "Thiruvarur",
+    "price": 108.28
+  },
+  {
+    "city": "Thoubal",
+    "price": 107.21
+  },
+  {
+    "city": "Thrissur",
+    "price": 114.62
+  },
+  {
+    "city": "Tikamgarh",
+    "price": 116.03
+  },
+  {
+    "city": "Tinsukia",
+    "price": 105.73
+  },
+  {
+    "city": "Tirap",
+    "price": 99.08
+  },
+  {
+    "city": "Tirunelveli",
+    "price": 108.14
+  },
+  {
+    "city": "Tiruppur",
+    "price": 108.51
+  },
+  {
+    "city": "Tiruvannamalai",
+    "price": 108.96
+  },
+  {
+    "city": "Tonk",
+    "price": 113.56
+  },
+  {
+    "city": "Trichy",
+    "price": 107.78
+  },
+  {
+    "city": "Trivandrum",
+    "price": 115.49
+  },
+  {
+    "city": "Tuensang",
+    "price": 105.9
+  },
+  {
+    "city": "Tumkur",
+    "price": 112.06
+  },
+  {
+    "city": "Tuticorin",
+    "price": 108.73
+  },
+  {
+    "city": "Udaipur",
+    "price": 113.37
+  },
+  {
+    "city": "Udalguri",
+    "price": 106.32
+  },
+  {
+    "city": "Udham Singh Nagar",
+    "price": 100.48
+  },
+  {
+    "city": "Udhampur",
+    "price": 105.38
+  },
+  {
+    "city": "Udupi",
+    "price": 110.56
+  },
+  {
+    "city": "Ujjain",
+    "price": 116.02
+  },
+  {
+    "city": "Ukhrul",
+    "price": 107.65
+  },
+  {
+    "city": "Umaria",
+    "price": 114.82
+  },
+  {
+    "city": "Una",
+    "price": 100.91
+  },
+  {
+    "city": "Unakoti",
+    "price": 103.48
+  },
+  {
+    "city": "Unnao",
+    "price": 101.82
+  },
+  {
+    "city": "Upper Dibang Valley",
+    "price": 99.67
+  },
+  {
+    "city": "Upper Siang",
+    "price": 99.67
+  },
+  {
+    "city": "Upper Sibansiri",
+    "price": 99.68
+  },
+  {
+    "city": "Uttar Dinajpur",
+    "price": 114.22
+  },
+  {
+    "city": "Uttar Kannad",
+    "price": 112.05
+  },
+  {
+    "city": "Uttarkashi",
+    "price": 101.79
+  },
+  {
+    "city": "Vadodara",
+    "price": 101.46
+  },
+  {
+    "city": "Vaishali",
+    "price": 114.56
+  },
+  {
+    "city": "Valsad",
+    "price": 102.46
+  },
+  {
+    "city": "Varanasi",
+    "price": 102.51
+  },
+  {
+    "city": "Vellore",
+    "price": 108.45
+  },
+  {
+    "city": "Vidisha",
+    "price": 115.39
+  },
+  {
+    "city": "Vikarabad",
+    "price": 116.63
+  },
+  {
+    "city": "Viluppuram",
+    "price": 108.9
+  },
+  {
+    "city": "Virudhunagar",
+    "price": 108.51
+  },
+  {
+    "city": "Vishakhapatnam",
+    "price": 118.1
+  },
+  {
+    "city": "Vizianagaram",
+    "price": 116.7
+  },
+  {
+    "city": "Wanaparthy",
+    "price": 117.07
+  },
+  {
+    "city": "Warangal",
+    "price": 115.71
+  },
+  {
+    "city": "Warangal Rural",
+    "price": 115.71
+  },
+  {
+    "city": "Wardha",
+    "price": 112.38
+  },
+  {
+    "city": "Washim",
+    "price": 112.63
+  },
+  {
+    "city": "Wayanad",
+    "price": 115.01
+  },
+  {
+    "city": "West Champaran",
+    "price": 114.67
+  },
+  {
+    "city": "West Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "West District",
+    "price": 110.8
+  },
+  {
+    "city": "West Garo Hills",
+    "price": 102.05
+  },
+  {
+    "city": "West Godavari",
+    "price": 116.64
+  },
+  {
+    "city": "West Imphal",
+    "price": 106.9
+  },
+  {
+    "city": "West Kameng",
+    "price": 99.67
+  },
+  {
+    "city": "West Karbi Anglong",
+    "price": 105.73
+  },
+  {
+    "city": "West Khasi Hills",
+    "price": 102.65
+  },
+  {
+    "city": "West Siang",
+    "price": 99.69
+  },
+  {
+    "city": "West Singhbhum",
+    "price": 105.55
+  },
+  {
+    "city": "West Tripura",
+    "price": 105
+  },
+  {
+    "city": "Wokha",
+    "price": 105.65
+  },
+  {
+    "city": "Yadadri Bhuvanagiri",
+    "price": 115.51
+  },
+  {
+    "city": "Yadgir",
+    "price": 111.28
+  },
+  {
+    "city": "Yamuna Nagar",
+    "price": 102.99
+  },
+  {
+    "city": "Yanam",
+    "price": 103.58
+  },
+  {
+    "city": "Yavatmal",
+    "price": 113.17
+  },
+  {
+    "city": "Zunheboto",
+    "price": 105.87
+  },
+  {
+    "city": "Andhra Pradesh",
+    "price": 117.35
+  },
+  {
+    "city": "Arunachal Pradesh",
+    "price": 99.53
+  },
+  {
+    "city": "Assam",
+    "price": 106.13
+  },
+  {
+    "city": "Bihar",
+    "price": 114.36
+  },
+  {
+    "city": "Chhattisgarh",
+    "price": 108.99
+  },
+  {
+    "city": "Dadra And Nagar Haveli",
+    "price": 99.63
+  },
+  {
+    "city": "Daman And Diu",
+    "price": 99.95
+  },
+  {
+    "city": "Delhi",
+    "price": 102.12
+  },
+  {
+    "city": "Goa",
+    "price": 104.05
+  },
+  {
+    "city": "Gujarat",
+    "price": 102.3
+  },
+  {
+    "city": "Haryana",
+    "price": 103.06
+  },
+  {
+    "city": "Himachal Pradesh",
+    "price": 102.46
+  },
+  {
+    "city": "Jammu And Kashmir",
+    "price": 106.5
+  },
+  {
+    "city": "Jharkhand",
+    "price": 106.07
+  },
+  {
+    "city": "Karnataka",
+    "price": 111.29
+  },
+  {
+    "city": "Kerala",
+    "price": 114.18
+  },
+  {
+    "city": "Madhya Pradesh",
+    "price": 115.42
+  },
+  {
+    "city": "Maharashtra",
+    "price": 112.41
+  },
+  {
+    "city": "Manipur",
+    "price": 107.53
+  },
+  {
+    "city": "Meghalaya",
+    "price": 102.02
+  },
+  {
+    "city": "Mizoram",
+    "price": 106.69
+  },
+  {
+    "city": "Nagaland",
+    "price": 105.3
+  },
+  {
+    "city": "Odisha",
+    "price": 109.88
+  },
+  {
+    "city": "Puducherry",
+    "price": 103.45
+  },
+  {
+    "city": "Punjab",
+    "price": 105.27
+  },
+  {
+    "city": "Rajasthan",
+    "price": 113.45
+  },
+  {
+    "city": "Sikkim",
+    "price": 109.06
+  },
+  {
+    "city": "Tamil Nadu",
+    "price": 108.76
+  },
+  {
+    "city": "Telangana",
+    "price": 116.31
+  },
+  {
+    "city": "Tripura",
+    "price": 104.62
+  },
+  {
+    "city": "Uttar Pradesh",
+    "price": 102.36
+  },
+  {
+    "city": "Uttarakhand",
+    "price": 101.11
+  },
+  {
+    "city": "West Bengal",
+    "price": 113.82
+  },
+  {
+    "city": "Bhubaneswar",
+    "price": 108.97
+  },
+  {
+    "city": "Thiruvananthapuram",
+    "price": 115.49
+  },
+  {
+    "city": "Chhatisgarh",
+    "price": 108.99
+  },
+  {
+    "city": "Jammu & Kashmir",
+    "price": 106.5
+  }
+]

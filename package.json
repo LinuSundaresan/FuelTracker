@@ -1,0 +1,14 @@
+{
+  "name": "ride-log-app",
+  "version": "1.0.0",
+  "description": "Ride Log (delivery & personal km, petrol spend, odometer mileage) built with Node.js, Express, EJS, and JSON file storage.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}

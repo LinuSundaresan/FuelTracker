@@ -1,0 +1,54 @@
+<!-- ADD -->
+<section id="add">
+  <div class="seg" id="kindSeg">
+    <button data-k="ride" class="on">🏍️ Ride</button>
+    <button data-k="fuel">⛽ Petrol</button>
+    <button data-k="odo">🔢 Odometer</button>
+  </div>
+
+  <form class="card" id="rideForm" autocomplete="off">
+    <h2 id="rideTitle">Add ride</h2>
+    <label for="rDate">Date</label><input type="date" id="rDate" required>
+    <label>Ride type</label>
+    <div class="seg" id="typeSeg">
+      <button type="button" data-v="delivery" class="del on">📦 Delivery</button>
+      <button type="button" data-v="personal" class="per">🙂 Personal</button>
+    </div>
+    <label for="rKm">Distance (km)</label><input id="rKm" type="number" inputmode="decimal" step="0.1" min="0" placeholder="e.g. 42.5" required>
+    <p class="note" id="rHint">Delivery: add your day's total (or per shift). Personal: add only when you know the distance.</p>
+    <label for="rNote">Note (optional)</label><input id="rNote" type="text" maxlength="120" placeholder="e.g. lunch rush, trip to market">
+    <button class="btn full" id="rSave" type="submit">Save ride</button>
+    <button class="btn ghost full" id="rCancel" type="button" style="display:none">Cancel edit</button>
+  </form>
+
+  <form class="card" id="fuelForm" autocomplete="off" style="display:none">
+    <h2 id="fuelTitle">Add petrol</h2>
+    <label for="fDate">Date</label><input type="date" id="fDate" required>
+    <label for="fAmt">Amount spent (₹)</label><input id="fAmt" type="number" inputmode="decimal" step="1" min="0" placeholder="e.g. 500" required>
+    <label for="fPrice">Petrol price (₹ / litre)</label>
+    <div class="row">
+      <input id="fPrice" type="number" inputmode="decimal" step="0.01" min="0" placeholder="auto from API" required>
+      <button type="button" class="btn ghost sm" id="fGet" style="flex:0 0 auto">↻ Today's</button>
+    </div>
+    <div class="price"><span id="priceInfo"></span></div>
+    <div class="price" style="justify-content:flex-start"><span>Litres filled:</span><b id="fLit" class="big" style="font-size:18px">—</b></div>
+    <label for="fOdo">Odometer reading (km, optional)</label><input id="fOdo" type="number" inputmode="numeric" step="1" min="0" placeholder="for exact tank-to-tank mileage">
+    <label style="display:flex;gap:8px;align-items:center;color:var(--ink)"><input type="checkbox" id="fFull" checked> Filled the tank full</label>
+    <label for="fNote">Note (optional)</label><input id="fNote" type="text" maxlength="120" placeholder="pump / station">
+    <button class="btn full" id="fSave" type="submit">Save petrol</button>
+    <button class="btn ghost full" id="fCancel" type="button" style="display:none">Cancel edit</button>
+  </form>
+
+  <form class="card" id="odoForm" autocomplete="off" style="display:none">
+    <h2 id="odoTitle">Odometer reading</h2>
+    <label for="oDate">Date</label><input type="date" id="oDate" required>
+    <label for="oRead">Odometer reading (km)</label><input id="oRead" type="number" inputmode="decimal" step="0.1" min="0" placeholder="e.g. 12420" required>
+    <label for="oPers">Personal km that day (optional)</label><input id="oPers" type="number" inputmode="decimal" step="0.1" min="0" placeholder="leave empty if none / unknown">
+    <p class="note">The day's distance = this reading − previous reading. Personal km (if you know it) is taken out; the rest is counted as delivery.</p>
+    <label style="display:flex;gap:8px;align-items:center;color:var(--ink)"><input type="checkbox" id="oBase"> Starting point only (don't add a ride for this day)</label>
+    <div class="price" style="display:block;margin-top:10px" id="oPreview"></div>
+    <label for="oNote">Note (optional)</label><input id="oNote" type="text" maxlength="120">
+    <button class="btn full" id="oSave" type="submit">Save reading</button>
+    <button class="btn ghost full" id="oCancel" type="button" style="display:none">Cancel edit</button>
+  </form>
+</section>

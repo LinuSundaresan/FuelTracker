@@ -1,0 +1,41 @@
+<!-- SETTINGS -->
+<section id="settings">
+  <div class="card">
+    <h2>Petrol price (India, free)</h2>
+    <label for="sCity" style="margin-top:0">Your city / district</label>
+    <input id="sCity" list="cityList" value="<%= db.settings.city || '' %>" placeholder="e.g. Pune, Chennai, New Delhi" autocomplete="off">
+    <datalist id="cityList">
+      <% cities.forEach(function(c) { %>
+        <option value="<%= c.city %>"></option>
+      <% }); %>
+    </datalist>
+    <div class="row" style="margin-top:10px">
+      <button class="btn" id="sFetch">Fetch today's price</button>
+    </div>
+    <p class="note" id="sPriceInfo"></p>
+    <p class="note">Source: OpenFuel (open data, no key). If it's offline you can always type the price by hand when adding petrol.</p>
+  </div>
+
+  <div class="card">
+    <h2>Data file (server)</h2>
+    <p class="note" id="fileInfo" style="margin-top:0">
+      All changes are saved automatically to <b><%= dataFile %></b> on the server.
+    </p>
+    <p class="note" id="lastSavedInfo"></p>
+    <hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
+    <div class="row">
+      <button class="btn ghost" id="bBackup">⬇ Backup (.json)</button>
+      <button class="btn ghost" id="bRestore">⬆ Restore</button>
+    </div>
+    <input type="file" id="restoreFile" accept=".json,application/json" style="display:none">
+    <p class="note" id="backupInfo"></p>
+    <div class="row" style="margin-top:10px">
+      <button class="btn ghost" id="bCsv">⬇ All entries (CSV)</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Danger zone</h2>
+    <button class="btn danger" id="bWipe">Delete all data</button>
+  </div>
+</section>

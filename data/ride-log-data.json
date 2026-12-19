@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "settings": {
+    "city": "Ernakulam",
+    "price": {
+      "value": 113.53,
+      "date": "2026-12-19",
+      "city": "Ernakulam",
+      "asOf": "2026-12-19T11:03:09.488756+05:30"
+    }
+  },
+  "meta": {
+    "lastBackup": "2026-12-19T09:10:17.274Z",
+    "lastSaved": "2026-12-19T09:10:17.274Z"
+  },
+  "entries": [
+    {
+      "id": "9a0b9074-76a5-48d4-8745-0ecba2d664e1",
+      "ts": 1797671252676,
+      "kind": "ride",
+      "date": "2026-12-18",
+      "type": "delivery",
+      "km": 100,
+      "note": "zepto"
+    },
+    {
+      "id": "41ef8ed9-54f2-43e5-af40-1eca6944a7bb",
+      "ts": 1797671331644,
+      "kind": "fuel",
+      "date": "2026-12-18",
+      "amount": 620,
+      "price": 110.53,
+      "litres": 5.609,
+      "odo": null,
+      "full": false,
+      "note": "BPCL Seaport Airport Road"
+    }
+  ]
+}
