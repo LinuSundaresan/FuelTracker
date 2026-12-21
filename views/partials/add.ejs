@@ -35,7 +35,10 @@
     <div class="price" style="justify-content:flex-start"><span>Litres filled:</span><b id="fLit" class="big" style="font-size:18px">—</b></div>
     <label for="fOdo">Odometer reading (km, optional)</label><input id="fOdo" type="number" inputmode="numeric" step="1" min="0" placeholder="for exact tank-to-tank mileage">
     <label style="display:flex;gap:8px;align-items:center;color:var(--ink)"><input type="checkbox" id="fFull" checked> Filled the tank full</label>
-    <label for="fNote">Note (optional)</label><input id="fNote" type="text" maxlength="120" placeholder="pump / station">
+    <label for="fNote">Pump / station (optional)</label>
+    <input id="fNote" list="pumpList" type="text" maxlength="120" placeholder="e.g. BPCL Seaport Airport Road">
+    <datalist id="pumpList"></datalist>
+    <div class="chips" id="pumpChips" style="margin:8px 0 0"></div>
     <button class="btn full" id="fSave" type="submit">Save petrol</button>
     <button class="btn ghost full" id="fCancel" type="button" style="display:none">Cancel edit</button>
   </form>

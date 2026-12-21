@@ -120,6 +120,42 @@ function fillCityList() {
   $('#cityList').innerHTML = cityList.map(c => `<option value="${esc(c.city)}">`).join('');
 }
 
+function savedPumps() {
+  const m = new Map();
+  const list = fuels().sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : b.ts - a.ts));
+  for (const f of list) {
+    const name = (f.note || '').trim();
+    if (!name) continue;
+    const key = name.toLowerCase();
+    const cur = m.get(key);
+    if (cur) cur.count++;
+    else m.set(key, { name, count: 1 });
+  }
+  return [...m.values()].map(x => x.name);
+}
+
+function highlightPumpChip() {
+  const val = ($('#fNote').value || '').trim().toLowerCase();
+  $$('#pumpChips .chip').forEach(b => b.classList.toggle('on', b.dataset.pump.toLowerCase() === val));
+}
+
+function fillPumpList() {
+  const pumps = savedPumps();
+  $('#pumpList').innerHTML = pumps.map(p => `<option value="${esc(p)}">`).join('');
+  const box = $('#pumpChips');
+  if (!pumps.length) {
+    box.innerHTML = '';
+    box.style.display = 'none';
+    return;
+  }
+  box.style.display = '';
+  box.innerHTML = pumps
+    .slice(0, 12)
+    .map(p => `<button type="button" class="chip" data-pump="${esc(p)}">${esc(p)}</button>`)
+    .join('');
+  highlightPumpChip();
+}
+
 function currentPrice() {
   const p = db.settings.price;
   return p && p.value > 0 ? p : null;
@@ -768,6 +804,7 @@ function renderAll() {
   if (!$('#pFrom').value) setDefaultRange();
   renderReports();
   renderSettings();
+  fillPumpList();
   fuelLive();
   earnLive();
 }
@@ -784,6 +821,7 @@ function showKind(k) {
   $('#earnForm').style.display = k === 'earning' ? '' : 'none';
   $('#odoForm').style.display = k === 'odo' ? '' : 'none';
   if (k === 'odo') odoLive();
+  if (k === 'fuel') fillPumpList();
   if (k === 'earning') earnLive();
 }
 
@@ -816,6 +854,7 @@ function resetForms() {
   $('#eSave').textContent = 'Save earning';
   $('#rCancel').style.display = $('#fCancel').style.display = $('#eCancel').style.display = 'none';
   $('#kindSeg').style.pointerEvents = '';
+  highlightPumpChip();
   fuelLive();
   earnLive();
 }
@@ -896,6 +935,7 @@ function startEdit(id) {
     $('#fuelTitle').textContent = 'Edit petrol';
     $('#fSave').textContent = 'Update petrol';
     $('#fCancel').style.display = 'block';
+    highlightPumpChip();
     fuelLive();
   }
 }
@@ -1106,6 +1146,13 @@ $('#rCancel').onclick = $('#fCancel').onclick = $('#eCancel').onclick = () => {
   go('history');
 };
 $('#fAmt').oninput = $('#fPrice').oninput = fuelLive;
+$('#fNote').oninput = highlightPumpChip;
+$('#pumpChips').onclick = e => {
+  const b = e.target.closest('[data-pump]');
+  if (!b) return;
+  $('#fNote').value = b.dataset.pump;
+  highlightPumpChip();
+};
 $('#eDate').onchange = $('#eAmt').oninput = earnLive;
 
 $('#fGet').onclick = async () => {
