@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "settings": {
+    "city": "Ernakulam",
+    "price": {
+      "value": 113.53,
+      "date": "2026-12-21",
+      "city": "Ernakulam",
+      "asOf": "2026-12-21T11:29:59.136035+05:30"
+    }
+  },
+  "meta": {
+    "lastBackup": "2026-12-19T09:10:17.274Z",
+    "lastSaved": "2026-12-21T15:21:02.132Z"
+  },
+  "entries": [
+    {
+      "id": "9a0b9074-76a5-48d4-8745-0ecba2d664e1",
+      "ts": 1797671252676,
+      "kind": "ride",
+      "date": "2026-12-18",
+      "type": "delivery",
+      "km": 100,
+      "note": "zepto"
+    },
+    {
+      "id": "41ef8ed9-54f2-43e5-af40-1eca6944a7bb",
+      "ts": 1797671331644,
+      "kind": "fuel",
+      "date": "2026-12-18",
+      "amount": 620,
+      "price": 110.53,
+      "litres": 5.609,
+      "odo": null,
+      "full": false,
+      "note": "BPCL Seaport Airport Road"
+    },
+    {
+      "id": "bdea399e-d71c-488b-a97d-0946e37eb0a8",
+      "ts": 1797701420420,
+      "kind": "earning",
+      "date": "2026-12-18",
+      "amount": 1077,
+      "note": "Zepto"
+    },
+    {
+      "id": "8da44065-3cbe-4600-ac4e-799e2f758236",
+      "ts": 1797701465646,
+      "kind": "earning",
+      "date": "2026-12-19",
+      "amount": 1039,
+      "note": "zepto"
+    },
+    {
+      "id": "7cb947e6-6253-4b16-b1e0-9fab8e781c59",
+      "ts": 1797701489709,
+      "kind": "fuel",
+      "date": "2026-12-19",
+      "amount": 260,
+      "price": 113.53,
+      "litres": 2.29,
+      "odo": null,
+      "full": false,
+      "note": ""
+    },
+    {
+      "id": "79fd4965-7fe7-496d-84af-0f4961b60bb3",
+      "ts": 1797701499771,
+      "kind": "ride",
+      "date": "2026-12-19",
+      "type": "delivery",
+      "km": 98,
+      "note": ""
+    },
+    {
+      "id": "e99f9d46-6a88-430f-925f-842ee60deba9",
+      "ts": 1797861776865,
+      "kind": "fuel",
+      "date": "2026-12-20",
+      "amount": 310,
+      "price": 113.53,
+      "litres": 2.731,
+      "odo": null,
+      "full": false,
+      "note": "IOCL Kakkanad"
+    },
+    {
+      "id": "71cc8c47-0b92-48b3-bc6e-42f8afa5f393",
+      "ts": 1797861798685,
+      "kind": "fuel",
+      "date": "2026-12-20",
+      "amount": 210,
+      "price": 113.53,
+      "litres": 1.85,
+      "odo": null,
+      "full": false,
+      "note": "BPCL Seaport Airport Road"
+    },
+    {
+      "id": "1aa6de18-bcd0-44d6-976f-2f9bb7011eb4",
+      "ts": 1797866305203,
+      "kind": "ride",
+      "date": "2026-12-20",
+      "type": "delivery",
+      "km": 152,
+      "note": "zepto"
+    },
+    {
+      "id": "7ee5b7ab-087a-4dc3-b384-a1822109dee4",
+      "ts": 1797866321389,
+      "kind": "ride",
+      "date": "2026-12-20",
+      "type": "personal",
+      "km": 18,
+      "note": "dress"
+    },
+    {
+      "id": "2b3a4d2a-2717-4931-b94f-869c02974491",
+      "ts": 1797866359635,
+      "kind": "earning",
+      "date": "2026-12-20",
+      "amount": 1754,
+      "note": "zepto"
+    },
+    {
+      "id": "9743f0b0-15df-4376-8e4c-ebe492b3bf49",
+      "ts": 1797866406851,
+      "kind": "fuel",
+      "date": "2026-12-21",
+      "amount": 260,
+      "price": 113.53,
+      "litres": 2.29,
+      "odo": null,
+      "full": false,
+      "note": "BPCL Seaport Airport Road"
+    },
+    {
+      "id": "2ea0f051-7453-42e8-9f5d-61c1f6ad4d01",
+      "ts": 1797866462129,
+      "kind": "earning",
+      "date": "2026-12-21",
+      "amount": 706,
+      "note": "zepto"
+    }
+  ]
+}
