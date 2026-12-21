@@ -1,11 +1,14 @@
 'use strict';
 
+require('dotenv').config();
+
 const path = require('path');
 const express = require('express');
 const {
   uid,
   cleanEntry,
   mergeInto,
+  initStore,
   readDb,
   mutateDb,
   readCities,
@@ -301,7 +304,14 @@ app.use((err, req, res, _next) => {
   res.status(500).send('Internal server error');
 });
 
-app.listen(PORT, () => {
-  console.log(`Ride Log server running at http://localhost:${PORT}`);
-  console.log(`Data file: ${dataFileDisplay()}`);
-});
+initStore()
+  .then(() => {
+    app.listen(PORT, () => {
+      console.log(`Ride Log server running at http://localhost:${PORT}`);
+      console.log(`Storage: ${dataFileDisplay()}`);
+    });
+  })
+  .catch(err => {
+    console.error('Failed to initialize storage:', err.message || err);
+    process.exit(1);
+  });

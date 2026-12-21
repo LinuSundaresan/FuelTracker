@@ -91,7 +91,8 @@ async function api(url, opts = {}) {
 function renderStore() {
   const s = $('#storeStatus');
   const n = db.entries.length;
-  s.innerHTML = `<span class="dot"></span><b>Saved to file</b><br>${esc(dataFile)} · ${n} ${n === 1 ? 'entry' : 'entries'}`;
+  const label = dataFile.startsWith('MongoDB') ? 'Saved to MongoDB' : 'Saved to file';
+  s.innerHTML = `<span class="dot"></span><b>${label}</b><br>${esc(dataFile)} · ${n} ${n === 1 ? 'entry' : 'entries'}`;
 }
 
 /* ================= fuel price API ================= */
@@ -789,7 +790,7 @@ function renderReports() {
 
 function renderSettings() {
   $('#sCity').value = db.settings.city || '';
-  $('#fileInfo').innerHTML = `All changes are saved automatically to <b>${esc(dataFile)}</b> on the server.`;
+  $('#fileInfo').innerHTML = `All changes are saved automatically to <b>${esc(dataFile)}</b>.`;
   const ls = db.meta && db.meta.lastSaved;
   $('#lastSavedInfo').textContent = ls ? `Last saved: ${new Date(ls).toLocaleString('en-IN')}` : '';
   const lb = db.meta && db.meta.lastBackup;
